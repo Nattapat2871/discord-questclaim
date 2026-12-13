@@ -71,6 +71,13 @@ A powerful, stealthy, and feature-rich JavaScript tool designed to automatically
 - In the main script, run `nam.debugVesktop()` to print a safe diagnostic snapshot of the real games, arRPC activities, presence activities, and stream metadata Vesktop currently exposes.
 - If all activity lists are empty, enable Discord **Activity Privacy > Share your detected activities with others** and Vesktop **Rich Presence / arRPC**. Some games are not detectable by Vesktop/arRPC, so a PLAY_ON_DESKTOP quest cannot start until a matching real activity is visible.
 
+## 🦀 Discord Phoenix (Sunbird) plugin
+
+Discord's new native client, **Discord Phoenix**, is written in Rust and has no Developer Console, so the JavaScript script cannot run there. For Phoenix, use the **quest-claim** plugin for [Sunbird](https://github.com/sunbird-tools/sunbird) in [`sunbird-phoenix/`](./sunbird-phoenix):
+
+- Built plugin: [`sunbird-phoenix/quest-claim.wasm`](./sunbird-phoenix/quest-claim.wasm), installed from **Settings → Sunbird → Install from file**
+- Rust source: [`sunbird-phoenix/quest-claim`](./sunbird-phoenix/quest-claim)
+- Full install, usage and build guide: [`sunbird-phoenix/README.md`](./sunbird-phoenix/README.md)
 ## 🛠️ Prerequisites: Enable Developer Console
 
 By default, Discord disables the Developer Console. You must enable it first to be able to paste the script. We have prepared a quick command to do this for you automatically!

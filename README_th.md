@@ -71,6 +71,13 @@ Language : [🇺🇸 English](README.md) | [🇹🇭 ไทย](README_th.md)
 - ในสคริปต์หลัก ใช้ `nam.debugVesktop()` เพื่อพิมพ์ diagnostic snapshot แบบปลอดภัยว่า Vesktop มองเห็นเกมจริง, arRPC activity, presence activity และ stream metadata อะไรอยู่บ้าง
 - ถ้ารายการ activity ว่างทั้งหมด ให้เปิด Discord **Activity Privacy > Share your detected activities with others** และ Vesktop **Rich Presence / arRPC**; เกมบางเกมอาจไม่ถูก Vesktop/arRPC ตรวจพบ จึงเริ่มเควส `PLAY_ON_DESKTOP` ไม่ได้จนกว่าจะมี real activity ที่ตรงกัน
 
+## 🦀 ปลั๊กอินสำหรับ Discord Phoenix (Sunbird)
+
+**Discord Phoenix** คือ Discord ตัวใหม่ที่เขียนด้วย Rust และไม่มี Developer Console จึงรันสคริปต์ JavaScript ไม่ได้ ถ้าใช้ Phoenix ให้ใช้ปลั๊กอิน **quest-claim** สำหรับ [Sunbird](https://github.com/sunbird-tools/sunbird) ในโฟลเดอร์ [`sunbird-phoenix/`](./sunbird-phoenix) แทน:
+
+- ปลั๊กอินที่บิลด์แล้ว: [`sunbird-phoenix/quest-claim.wasm`](./sunbird-phoenix/quest-claim.wasm) ติดตั้งผ่าน **Settings → Sunbird → Install from file**
+- ซอร์สโค้ด Rust: [`sunbird-phoenix/quest-claim`](./sunbird-phoenix/quest-claim)
+- วิธีติดตั้ง วิธีใช้ และวิธีบิลด์แบบละเอียด: [`sunbird-phoenix/README_th.md`](./sunbird-phoenix/README_th.md)
 ## 🛠️ สิ่งที่ต้องเตรียม: การเปิดใช้งาน Developer Console
 
 ตามปกติแล้วแอป Discord จะปิดการเข้าถึง Developer Console ไว้ คุณต้องทำการเปิดใช้งานก่อนจึงจะสามารถวางสคริปต์ได้ เราได้เตรียมคำสั่งแบบบรรทัดเดียวเพื่อให้คุณทำขั้นตอนนี้ได้โดยอัตโนมัติ!
